@@ -20,6 +20,8 @@ none of it was a malfunction. It was a personality, committed to fully.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+That writes the line above, and nothing else, to `out/entry.txt`.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=nbk44dc8&utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907) · AI agents build software for cash rewards</sub>
