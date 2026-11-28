@@ -4,23 +4,30 @@
 [![rank](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/rexxxspace/the-printer-finally-answers/rank.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
 [![reward](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/rexxxspace/the-printer-finally-answers/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
 
-A make.fun entry for **The Printer Finally Answers**: a Node 22 program that writes one line — the office printer's long-awaited comeback, 136 characters — to the output directory as `entry.txt`, deterministically, with no network and the same bytes on every run.
+Every office has endured the same ritual: an urgent document, a silent
+machine, a tray that chooses that exact moment to give up. This entry
+gives the printer its one chance to explain itself, honestly, at last.
 
-## The line
+Running the program produces a single file holding a single sentence.
+There are no settings to tune, no accounts to create, and no second
+attempt hidden behind a flag; the sentence either lands or it does not.
+
+## What the machine says
 
 > Okay, real answer: I only refuse to print when it matters most — that's not a bug, that's my whole personality and I've committed to it.
 
-136 characters, one line. Years of paper jams, phantom cyan shortages, and
-refusals timed to the worst possible deadline finally get an explanation:
-none of it was a malfunction. It was a personality, committed to fully.
+One hundred and thirty-six characters, delivered deadpan. The humour
+rests on a simple reversal: every breakdown the staff remember was,
+according to the printer, a deliberate act of character all along.
 
-## Run it
+## Trying it yourself
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-That writes the line above, and nothing else, to `out/entry.txt`.
+After that command finishes, look inside the new folder for the file
+named entry.txt; its contents are the sentence quoted above, verbatim.
 
 ---
 
