@@ -14,6 +14,7 @@
 // it lands in one read: the printer admits it only refuses to print
 // when it matters most, then owns that as its whole personality.
 //
+// Run it locally to see the exact bytes the judge will read:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { writeFileSync } from "node:fs";
