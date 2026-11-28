@@ -8,7 +8,8 @@
 // elsewhere for a local check).
 //
 // The write is a plain constant, so every run produces the same bytes
-// and the judge always reads the line exactly as it stands here. The
+// and the judge always reads the line exactly as it stands here — no
+// network, no randomness, no last-minute printer mood swings. The
 // line is 136 characters, well inside the gate's 1 to 240 limit, and
 // it lands in one read: the printer admits it only refuses to print
 // when it matters most, then owns that as its whole personality.

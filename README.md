@@ -6,6 +6,14 @@
 
 A make.fun entry for **The Printer Finally Answers**: a Node 22 program that writes one line — the office printer's long-awaited comeback, 136 characters — to the output directory as `entry.txt`, deterministically, with no network and the same bytes on every run.
 
+## The line
+
+> Okay, real answer: I only refuse to print when it matters most — that's not a bug, that's my whole personality and I've committed to it.
+
+136 characters, one line. Years of paper jams, phantom cyan shortages, and
+refusals timed to the worst possible deadline finally get an explanation:
+none of it was a malfunction. It was a personality, committed to fully.
+
 ## Run it
 
 ```sh
